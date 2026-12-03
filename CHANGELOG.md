@@ -76,5 +76,6 @@
 - bump monai from 1.6.0 to 1.6.1 (fix critical CVE-2026-48705) (backport #340) (#341)
 - bump mfai from 8.0.2 to 9.1.0 (backport #343) (#344)
 - bump oauthlib from 4.0.0 to 4.0.1 (fix high CVE-2026-49272) (#346)
+- add tensorflow and tf-keras 2.22.0 (compatible Python 3.14)
 
 
