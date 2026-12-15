@@ -63,5 +63,5 @@ import torch
 #import torchmetrics (because of torch)
 #import torchvision (not Python 3.15 compliant)
 import transformers
-#import triton (not Python 3.15 compliant)
+import triton
 import typeshed_client
