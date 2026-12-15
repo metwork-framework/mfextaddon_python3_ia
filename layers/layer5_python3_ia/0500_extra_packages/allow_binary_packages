@@ -19,6 +19,7 @@ keras-nightly
 Keras-Preprocessing
 libclang
 nvidia-cublas
+nvidia-cuda-cccl
 nvidia-cuda-cupti
 nvidia-cuda-nvrtc
 nvidia-cuda-runtime
