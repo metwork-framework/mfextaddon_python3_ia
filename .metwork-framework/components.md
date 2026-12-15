@@ -4,7 +4,7 @@
 | [antlr4-python3-runtime](http://www.antlr.org) | 4.9.3 | python3_ia |
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
 | [cuda-pathfinder](https://pypi.org/project/cuda-pathfinder) | 1.5.5 | python3_ia |
-| [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.0.3.0 | python3_ia |
+| [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.2.2 | python3_ia |
 | [dataclasses-json](https://github.com/lidatong/dataclasses-json) | 0.6.7 | python3_ia |
 | [diffusers](https://github.com/huggingface/diffusers) | 0.38.0 | python3_ia |
 | [dm-tree](https://github.com/deepmind/tree) | 0.1.9 | python3_ia |
@@ -26,21 +26,21 @@
 | [ml_dtypes](https://github.com/jax-ml/ml_dtypes) | 0.6.0 | python3_ia |
 | [mpmath](http://mpmath.org/) | 1.3.0 | python3_ia |
 | [namex](https://pypi.org/project/namex) | 0.0.9 | python3_ia |
-| [nvidia-cublas](https://developer.nvidia.com/cuda-zone) | 13.1.1.3 | python3_ia |
-| [nvidia-cuda-cupti](https://developer.nvidia.com/cuda-zone) | 13.0.85 | python3_ia |
-| [nvidia-cuda-nvrtc](https://developer.nvidia.com/cuda-zone) | 13.0.88 | python3_ia |
-| [nvidia-cuda-runtime](https://developer.nvidia.com/cuda-zone) | 13.0.96 | python3_ia |
-| [nvidia-cudnn-cu13](https://developer.nvidia.com/cuda-zone) | 9.20.0.48 | python3_ia |
-| [nvidia-cufft](https://developer.nvidia.com/cuda-zone) | 12.0.0.61 | python3_ia |
-| [nvidia-cufile](https://developer.nvidia.com/cuda-zone) | 1.15.1.6 | python3_ia |
-| [nvidia-curand](https://developer.nvidia.com/cuda-zone) | 10.4.0.35 | python3_ia |
-| [nvidia-cusolver](https://developer.nvidia.com/cuda-zone) | 12.0.4.66 | python3_ia |
-| [nvidia-cusparse](https://developer.nvidia.com/cuda-zone) | 12.6.3.3 | python3_ia |
+| [nvidia-cublas](https://developer.nvidia.com/cuda-zone) | 13.4.1.3 | python3_ia |
+| [nvidia-cuda-cccl](https://developer.nvidia.com/cuda-zone) | 13.3.3.4.1 | python3_ia |
+| [nvidia-cuda-cupti](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
+| [nvidia-cuda-nvrtc](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
+| [nvidia-cuda-runtime](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
+| [nvidia-cudnn-cu13](https://developer.nvidia.com/cuda-zone) | 9.26.0.51 | python3_ia |
+| [nvidia-cufft](https://developer.nvidia.com/cuda-zone) | 12.2.0.57 | python3_ia |
+| [nvidia-cufile](https://developer.nvidia.com/cuda-zone) | 1.17.1.22 | python3_ia |
+| [nvidia-cusolver](https://developer.nvidia.com/cuda-zone) | 12.2.0.11 | python3_ia |
+| [nvidia-cusparse](https://developer.nvidia.com/cuda-zone) | 12.7.10.12 | python3_ia |
 | [nvidia-cusparselt-cu13](https://developer.nvidia.com/cusparselt) | 0.8.1 | python3_ia |
-| [nvidia-nccl-cu13](https://developer.nvidia.com/cuda-zone) | 2.29.7 | python3_ia |
-| [nvidia-nvjitlink](https://developer.nvidia.com/cuda-zone) | 13.0.88 | python3_ia |
-| [nvidia-nvshmem-cu13](https://developer.nvidia.com/cuda-zone) | 3.4.5 | python3_ia |
-| [nvidia-nvtx](https://developer.nvidia.com/cuda-zone) | 13.0.85 | python3_ia |
+| [nvidia-nccl-cu13](https://developer.nvidia.com/cuda-zone) | 2.30.7 | python3_ia |
+| [nvidia-nvjitlink](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
+| [nvidia-nvshmem-cu13](https://developer.nvidia.com/cuda-zone) | 3.7.2 | python3_ia |
+| [nvidia-nvtx](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
 | [oauthlib](https://github.com/oauthlib/oauthlib) | 3.2.2 | python3_ia |
 | [omegaconf](https://github.com/omry/omegaconf) | 2.3.1 | python3_ia |
 | [onnx](https://onnx.ai/) | 1.22.0 | python3_ia |
@@ -58,7 +58,8 @@
 | [tensorboardX](https://github.com/lanpa/tensorboardX) | 2.6.5 | python3_ia |
 | [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
 | [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.1 | python3_ia |
+| [torch](https://pytorch.org) | 2.15.0 | python3_ia |
 | [transformers](https://github.com/huggingface/transformers) | 5.16.1 | python3_ia |
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
-*(60 components)*
+*(61 components)*

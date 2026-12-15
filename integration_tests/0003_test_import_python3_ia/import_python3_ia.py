@@ -58,7 +58,7 @@ import tensorboardX
 import tiktoken
 #import timm (because of torch)
 import tokenizers
-#import torch (not Python 3.15 compliant)
+import torch
 #import torch_geometric (because of torch)
 #import torchmetrics (because of torch)
 #import torchvision (not Python 3.15 compliant)
