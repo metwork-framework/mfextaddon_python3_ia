@@ -61,7 +61,7 @@ import tokenizers
 import torch
 #import torch_geometric (because of torch)
 #import torchmetrics (because of torch)
-#import torchvision (not Python 3.15 compliant)
+import torchvision
 import transformers
 import triton
 import typeshed_client

@@ -59,8 +59,9 @@
 | [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
 | [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.1 | python3_ia |
 | [torch](https://pytorch.org) | 2.15.0 | python3_ia |
+| [torchvision](https://github.com/pytorch/vision) | 0.29.2 | python3_ia |
 | [transformers](https://github.com/huggingface/transformers) | 5.16.1 | python3_ia |
 | [triton](https://github.com/triton-lang/triton/) | 3.9.0 | python3_ia |
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
-*(62 components)*
+*(63 components)*
