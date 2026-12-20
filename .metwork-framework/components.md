@@ -5,6 +5,7 @@
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
 | [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.50.2 | python3_ia |
+| [cuda-bindings](https://pypi.org/project/cuda-bindings) | 13.5.1 | python3_ia |
 | [cuda-pathfinder](https://pypi.org/project/cuda-pathfinder) | 1.5.5 | python3_ia |
 | [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.2.2 | python3_ia |
 | [dataclasses-json](https://github.com/lidatong/dataclasses-json) | 0.6.7 | python3_ia |
@@ -73,4 +74,4 @@
 | [triton](https://github.com/triton-lang/triton/) | 3.9.0 | python3_ia |
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
-*(72 components)*
+*(73 components)*

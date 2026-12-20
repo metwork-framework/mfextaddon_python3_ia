@@ -3,7 +3,7 @@ import antlr4 #antlr4-python3-runtime
 import astunparse
 import axial_attention
 import bitsandbytes
-#from cuda import bindings (not Python 3.15 compliant)
+from cuda import bindings
 from cuda import pathfinder
 import dataclasses_json
 import diffusers
