@@ -4,7 +4,7 @@
 | [antlr4-python3-runtime](http://www.antlr.org) | 4.9.3 | python3_ia |
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
 | [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
-| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.49.2 | python3_ia |
+| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.51.0 | python3_ia |
 | [cuda-bindings](https://pypi.org/project/cuda-bindings) | 13.5.1 | python3_ia |
 | [cuda-pathfinder](https://pypi.org/project/cuda-pathfinder) | 1.5.5 | python3_ia |
 | [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.2.2 | python3_ia |
@@ -70,7 +70,7 @@
 | [tensorflow](https://www.tensorflow.org/) | 2.22.0 | python3_ia |
 | [tf_keras](https://keras.io/) | 2.22.0 | python3_ia |
 | [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
-| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.22 | python3_ia |
+| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.32 | python3_ia |
 | [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.1 | python3_ia |
 | [torch-geometric](https://pyg.org) | 2.7.0 | python3_ia |
 | [torch](https://pytorch.org) | 2.15.0 | python3_ia |
