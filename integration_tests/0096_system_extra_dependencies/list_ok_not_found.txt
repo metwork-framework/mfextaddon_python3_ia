@@ -24,3 +24,4 @@ libnvJitLink.so.13
 librocrand.so.1
 libsvml.so
 libsycl.so.8
+libsycl.so.9
