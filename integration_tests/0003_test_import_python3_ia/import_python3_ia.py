@@ -1,8 +1,8 @@
 import absl #absl_py
 import antlr4 #antlr4-python3-runtime
 import astunparse
-#import axial_attention (because of torch)
-#import bitsandbytes (because of torch)
+import axial_attention
+import bitsandbytes
 #from cuda import bindings (not Python 3.15 compliant)
 from cuda import pathfinder
 import dataclasses_json
@@ -21,9 +21,9 @@ import jsonargparse
 import _jsonnet #jsonnet
 #import keras (because of tensorflow)
 import clang #libclang
-#import lightning_fabric (because of torch)
+import lightning_fabric
 import lightning_utilities
-#import lightning (because of torch)
+import lightning
 import marshmallow
 #import mfai (because of onnxruntime)
 import ml_dtypes
@@ -42,11 +42,11 @@ import onnx
 import onnxscript
 import opt_einsum
 import optree
-#import pytorch_lightning (because of torch)
+import pytorch_lightning
 import requests_oauthlib
 import rsa
 import safetensors
-#import segmentation_models_pytorch (because of torch)
+import segmentation_models_pytorch
 import sentencepiece
 import sympy
 import tabulate
@@ -56,11 +56,11 @@ import tensorboardX
 #import tensorflow (not Python 3.15 compliant)
 #import tf_keras (because of tensorflow)
 import tiktoken
-#import timm (because of torch)
+import timm
 import tokenizers
 import torch
-#import torch_geometric (because of torch)
-#import torchmetrics (because of torch)
+import torch_geometric
+import torchmetrics
 import torchvision
 import transformers
 import triton

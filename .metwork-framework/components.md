@@ -3,6 +3,8 @@
 | [absl-py](https://github.com/abseil/abseil-py) | 2.2.2 | python3_ia |
 | [antlr4-python3-runtime](http://www.antlr.org) | 4.9.3 | python3_ia |
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
+| [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
+| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.50.2 | python3_ia |
 | [cuda-pathfinder](https://pypi.org/project/cuda-pathfinder) | 1.5.5 | python3_ia |
 | [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.2.2 | python3_ia |
 | [dataclasses-json](https://github.com/lidatong/dataclasses-json) | 0.6.7 | python3_ia |
@@ -20,7 +22,9 @@
 | [jsonargparse](https://pypi.org/project/jsonargparse) | 4.46.0 | python3_ia |
 | [jsonnet](https://jsonnet.org) | 0.21.0 | python3_ia |
 | [libclang](https://github.com/sighingnow/libclang) | 18.1.1 | python3_ia |
+| [lightning-fabric](https://github.com/Lightning-AI/lightning) | 2.6.6 | python3_ia |
 | [lightning-utilities](https://github.com/Lightning-AI/utilities) | 0.15.3 | python3_ia |
+| [lightning](https://github.com/Lightning-AI/lightning) | 2.6.6 | python3_ia |
 | [lit](http://llvm.org) | 18.1.8 | python3_ia |
 | [marshmallow](https://pypi.org/project/marshmallow) | 3.26.2 | python3_ia |
 | [ml_dtypes](https://github.com/jax-ml/ml_dtypes) | 0.6.0 | python3_ia |
@@ -47,9 +51,11 @@
 | [onnxscript](https://microsoft.github.io/onnxscript/) | 0.2.5 | python3_ia |
 | [opt_einsum](https://pypi.org/project/opt_einsum) | 3.4.0 | python3_ia |
 | [optree](https://github.com/metaopt/optree) | 0.20.0 | python3_ia |
+| [pytorch-lightning](https://github.com/Lightning-AI/lightning) | 2.6.6 | python3_ia |
 | [requests-oauthlib](https://github.com/requests/requests-oauthlib) | 2.0.0 | python3_ia |
 | [rsa](https://stuvel.eu/rsa) | 4.9 | python3_ia |
 | [safetensors](https://github.com/huggingface/safetensors) | 0.8.0 | python3_ia |
+| [segmentation_models_pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | 0.5.0 | python3_ia |
 | [sentencepiece](https://github.com/google/sentencepiece) | 0.2.1 | python3_ia |
 | [sympy](https://sympy.org) | 1.14.0 | python3_ia |
 | [tabulate](https://github.com/astanin/python-tabulate) | 0.9.0 | python3_ia |
@@ -57,11 +63,14 @@
 | [tensorboard](https://github.com/tensorflow/tensorboard) | 2.20.0 | python3_ia |
 | [tensorboardX](https://github.com/lanpa/tensorboardX) | 2.6.5 | python3_ia |
 | [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
+| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.30 | python3_ia |
 | [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.1 | python3_ia |
+| [torch-geometric](https://pyg.org) | 2.7.0 | python3_ia |
 | [torch](https://pytorch.org) | 2.15.0 | python3_ia |
+| [torchmetrics](https://github.com/Lightning-AI/torchmetrics) | 1.9.0 | python3_ia |
 | [torchvision](https://github.com/pytorch/vision) | 0.29.2 | python3_ia |
 | [transformers](https://github.com/huggingface/transformers) | 5.16.1 | python3_ia |
 | [triton](https://github.com/triton-lang/triton/) | 3.9.0 | python3_ia |
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
-*(63 components)*
+*(72 components)*
