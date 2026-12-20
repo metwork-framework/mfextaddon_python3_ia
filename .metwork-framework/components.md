@@ -4,7 +4,7 @@
 | [antlr4-python3-runtime](http://www.antlr.org) | 4.9.3 | python3_ia |
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
 | [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
-| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.50.2 | python3_ia |
+| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.51.0 | python3_ia |
 | [cuda-bindings](https://pypi.org/project/cuda-bindings) | 13.5.1 | python3_ia |
 | [cuda-pathfinder](https://pypi.org/project/cuda-pathfinder) | 1.5.5 | python3_ia |
 | [cuda-toolkit](https://developer.nvidia.com/cuda-toolkit) | 13.2.2 | python3_ia |
@@ -19,7 +19,7 @@
 | [grpcio](https://grpc.io) | 1.84.0 | python3_ia |
 | [hf-xet](https://github.com/huggingface/xet-core) | 1.8.2 | python3_ia |
 | [huggingface_hub](https://github.com/huggingface/huggingface_hub) | 1.33.0 | python3_ia |
-| [hydra-core](https://github.com/facebookresearch/hydra) | 1.3.5 | python3_ia |
+| [hydra-core](https://github.com/hydra-ecosystem/hydra) | 1.3.8 | python3_ia |
 | [jsonargparse](https://pypi.org/project/jsonargparse) | 4.46.0 | python3_ia |
 | [jsonnet](https://jsonnet.org) | 0.21.0 | python3_ia |
 | [libclang](https://github.com/sighingnow/libclang) | 18.1.1 | python3_ia |
@@ -46,9 +46,9 @@
 | [nvidia-nvjitlink](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
 | [nvidia-nvshmem-cu13](https://developer.nvidia.com/cuda-zone) | 3.7.2 | python3_ia |
 | [nvidia-nvtx](https://developer.nvidia.com/cuda-zone) | 13.2.86 | python3_ia |
-| [oauthlib](https://github.com/oauthlib/oauthlib) | 3.2.2 | python3_ia |
+| [oauthlib](https://github.com/oauthlib/oauthlib) | 4.0.1 | python3_ia |
 | [omegaconf](https://github.com/omry/omegaconf) | 2.3.1 | python3_ia |
-| [onnx](https://onnx.ai/) | 1.22.0 | python3_ia |
+| [onnx](https://onnx.ai/) | 1.23.2 | python3_ia |
 | [onnxscript](https://microsoft.github.io/onnxscript/) | 0.2.5 | python3_ia |
 | [opt_einsum](https://pypi.org/project/opt_einsum) | 3.4.0 | python3_ia |
 | [optree](https://github.com/metaopt/optree) | 0.20.0 | python3_ia |
@@ -64,7 +64,7 @@
 | [tensorboard](https://github.com/tensorflow/tensorboard) | 2.20.0 | python3_ia |
 | [tensorboardX](https://github.com/lanpa/tensorboardX) | 2.6.5 | python3_ia |
 | [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
-| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.30 | python3_ia |
+| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.32 | python3_ia |
 | [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.1 | python3_ia |
 | [torch-geometric](https://pyg.org) | 2.7.0 | python3_ia |
 | [torch](https://pytorch.org) | 2.15.0 | python3_ia |
