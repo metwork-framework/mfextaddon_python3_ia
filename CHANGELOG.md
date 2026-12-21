@@ -71,12 +71,25 @@
 - bump grpcio from 1.76.0 to 1.84.0 (compat. Python 3.15) (#330)
 - bump tiktoken from 0.12.0 to 0.14.0 (compat. Python 3.15)
 - bump oauthlib from 3.2.2 to 4.0.0 (fix 2 moderate CVE) (#333)
+- bump onnx from 1.22.0 to 1.23.2 (fix medium CVE-2026-115921) (#335)
 - bump onnx from 1.22.0 to 1.23.2 (fix 3 medium CVE) (backport #335) (#336)
+- bump hydra-core from 1.3.7 to 1.3.8 (fix high GHSA-WF6J-7HVR-GR93)
 - bump hydra-core from 1.3.7 to 1.3.8 (fix high GHSA-WF6J-7HVR-GR93) (backport #337) (#338)
+- bump monai from 1.6.0 to 1.6.1 (fix critical CVE-2026-48705) (#340)
 - bump monai from 1.6.0 to 1.6.1 (fix critical CVE-2026-48705) (backport #340) (#341)
+- bump mfai from 8.0.2 to 9.1.0 (#343)
 - bump mfai from 8.0.2 to 9.1.0 (backport #343) (#344)
 - bump oauthlib from 4.0.0 to 4.0.1 (fix high CVE-2026-49272) (#346)
+- bump oauthlib from 4.0.0 to 4.0.1 (fix high CVE-2026-49272) (#346)
+- add tensorflow and tf-keras 2.22.0 (compatible Python 3.14)
 - add tensorflow and tf-keras 2.22.0 (compatible Python 3.14)
 - bump torch from 2.14.0 to 2.15.0 (compat. Python 3.15)
+- bump torch from 2.14.0 to 2.15.0 (compat. Python 3.15)
+- bump cuda-bindings from 13.3.1 to 13.5.1 (compat. Python 3.15)
+- bump cuda-bindings from 13.3.1 to 13.5.1 (compat. Python 3.15)
+- upgrade huggingface_hub to 1.33.0 and hf-xet to 1.8.2
+- upgrade huggingface_hub to 1.33.0 and hf-xet to 1.8.2
+- bump bitsandbytes to 0.51.0 and timm to 1.0.32 (#359)
+- bump bitsandbytes to 0.51.0 and timm to 1.0.32 (#359)
 
 
