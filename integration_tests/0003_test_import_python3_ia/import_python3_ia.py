@@ -10,11 +10,26 @@ import einops
 import flatbuffers
 import google_auth_oauthlib
 import google #google_auth
+<<<<<<< HEAD
+=======
+import pasta #google_pasta
+import grpc #grpcio
+import hf_xet
+import httpcore2
+import httpx2
+>>>>>>> 154806a (feat: bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808))
 import huggingface_hub
 import hydra #hydra-core
 import importlib_resources
 import jsonargparse
 import _jsonnet #jsonnet
+<<<<<<< HEAD
+=======
+import keras
+import kernels
+import clang #libclang
+import lightning_fabric
+>>>>>>> 154806a (feat: bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808))
 import lightning_utilities
 import lightning
 import pasta #google_pasta
@@ -69,4 +84,5 @@ import torchmetrics
 import torchvision
 import transformers
 import triton
+import truststore
 import typeshed_client

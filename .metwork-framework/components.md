@@ -6,21 +6,31 @@
 | [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.49.1 | python3_ia |
 | [dataclasses-json](https://github.com/lidatong/dataclasses-json) | 0.6.7 | python3_ia |
-| [diffusers](https://github.com/huggingface/diffusers) | 0.38.0 | python3_ia |
+| [diffusers](https://github.com/huggingface/diffusers) | 0.43.0 | python3_ia |
 | [dm-tree](https://github.com/deepmind/tree) | 0.1.9 | python3_ia |
 | [einops](https://github.com/arogozhnikov/einops) | 0.8.1 | python3_ia |
 | [flatbuffers](https://google.github.io/flatbuffers/) | 25.2.10 | python3_ia |
 | [google-auth-oauthlib](https://github.com/GoogleCloudPlatform/google-auth-library-python-oauthlib) | 1.2.2 | python3_ia |
 | [google-auth](https://github.com/googleapis/google-auth-library-python) | 2.40.1 | python3_ia |
 | [google-pasta](https://github.com/google/pasta) | 0.2.0 | python3_ia |
+<<<<<<< HEAD
 | [grpcio](https://grpc.io) | 1.71.0 | python3_ia |
 | [hf-xet](https://github.com/huggingface/xet-core) | 1.4.3 | python3_ia |
 | [huggingface_hub](https://github.com/huggingface/huggingface_hub) | 0.34.6 | python3_ia |
 | [hydra-core](https://github.com/facebookresearch/hydra) | 1.3.2 | python3_ia |
 | [importlib_resources](https://pypi.org/project/importlib_resources) | 6.5.2 | python3_ia |
+=======
+| [grpcio](https://grpc.io) | 1.84.0 | python3_ia |
+| [hf-xet](https://github.com/huggingface/xet-core) | 1.8.2 | python3_ia |
+| [httpcore2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
+| [httpx2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
+| [huggingface_hub](https://github.com/huggingface/huggingface_hub) | 2.4.0 | python3_ia |
+| [hydra-core](https://github.com/hydra-ecosystem/hydra) | 1.3.8 | python3_ia |
+>>>>>>> 154806a (feat: bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808))
 | [jsonargparse](https://pypi.org/project/jsonargparse) | 4.46.0 | python3_ia |
 | [jsonnet](https://jsonnet.org) | 0.21.0 | python3_ia |
 | [keras](https://pypi.org/project/keras) | 3.15.1 | python3_ia |
+| [kernels](https://pypi.org/project/kernels) | 0.19.3 | python3_ia |
 | [libclang](https://github.com/sighingnow/libclang) | 18.1.1 | python3_ia |
 | [lightning-utilities](https://github.com/Lightning-AI/utilities) | 0.14.3 | python3_ia |
 | [lightning](https://github.com/Lightning-AI/lightning) | 2.6.6 | python3_ia |
@@ -63,6 +73,7 @@
 | [tabulate](https://github.com/astanin/python-tabulate) | 0.9.0 | python3_ia |
 | [tensorboard-data-server](https://github.com/tensorflow/tensorboard/tree/master/tensorboard/data/server) | 0.7.2 | python3_ia |
 | [tensorboard](https://github.com/tensorflow/tensorboard) | 2.20.0 | python3_ia |
+<<<<<<< HEAD
 | [tensorflow-hub](https://github.com/tensorflow/hub) | 0.16.1 | python3_ia |
 | [tensorflow](https://www.tensorflow.org/) | 2.20.0 | python3_ia |
 | [tf_keras](https://keras.io/) | 2.20.1 | python3_ia |
@@ -78,3 +89,21 @@
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
 *(76 components)*
+=======
+| [tensorboardX](https://github.com/lanpa/tensorboardX) | 2.6.5 | python3_ia |
+| [tensorflow](https://www.tensorflow.org/) | 2.22.0 | python3_ia |
+| [tf_keras](https://keras.io/) | 2.22.0 | python3_ia |
+| [tiktoken](https://github.com/openai/tiktoken) | 0.14.0 | python3_ia |
+| [timm](https://github.com/huggingface/pytorch-image-models) | 1.0.32 | python3_ia |
+| [tokenizers](https://github.com/huggingface/tokenizers) | 0.23.3 | python3_ia |
+| [torch-geometric](https://pyg.org) | 2.7.0 | python3_ia |
+| [torch](https://pytorch.org) | 2.15.0 | python3_ia |
+| [torchmetrics](https://github.com/Lightning-AI/torchmetrics) | 1.9.0 | python3_ia |
+| [torchvision](https://github.com/pytorch/vision) | 0.29.2 | python3_ia |
+| [transformers](https://github.com/huggingface/transformers) | 5.25.1 | python3_ia |
+| [triton](https://github.com/triton-lang/triton/) | 3.9.0 | python3_ia |
+| [truststore](https://pypi.org/project/truststore) | 0.10.5 | python3_ia |
+| [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
+
+*(83 components)*
+>>>>>>> 154806a (feat: bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808))
