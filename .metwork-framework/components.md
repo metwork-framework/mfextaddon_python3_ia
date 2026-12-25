@@ -18,8 +18,6 @@
 | [google-pasta](https://github.com/google/pasta) | 0.2.0 | python3_ia |
 | [grpcio](https://grpc.io) | 1.84.0 | python3_ia |
 | [hf-xet](https://github.com/huggingface/xet-core) | 1.8.2 | python3_ia |
-| [httpcore2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
-| [httpx2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
 | [huggingface_hub](https://github.com/huggingface/huggingface_hub) | 2.4.0 | python3_ia |
 | [hydra-core](https://github.com/hydra-ecosystem/hydra) | 1.3.8 | python3_ia |
 | [jsonargparse](https://pypi.org/project/jsonargparse) | 4.46.0 | python3_ia |
@@ -81,7 +79,6 @@
 | [torchvision](https://github.com/pytorch/vision) | 0.29.2 | python3_ia |
 | [transformers](https://github.com/huggingface/transformers) | 5.25.1 | python3_ia |
 | [triton](https://github.com/triton-lang/triton/) | 3.9.0 | python3_ia |
-| [truststore](https://pypi.org/project/truststore) | 0.10.5 | python3_ia |
 | [typeshed_client](https://github.com/JelleZijlstra/typeshed_client) | 2.8.2 | python3_ia |
 
-*(83 components)*
+*(80 components)*
