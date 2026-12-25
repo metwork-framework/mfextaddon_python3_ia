@@ -10,6 +10,7 @@ google-auth-oauthlib
 google-pasta
 grpcio
 hf_xet
+httpx2
 hydra-core
 Keras
 keras-nightly
@@ -49,6 +50,7 @@ tensorflow-estimator
 tensorflow-hub
 tensorflow-io-gcs-filesystem
 tf-estimator-nightly
+tomlkit
 torch
 tensorflow-io
 torchvision

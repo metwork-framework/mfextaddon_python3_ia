@@ -2,7 +2,7 @@
 | --- | --- | --- |
 | [absl-py](https://github.com/abseil/abseil-py) | 2.2.2 | python3_ia |
 | [antlr4-python3-runtime](http://www.antlr.org) | 4.9.3 | python3_ia |
-| [anyio](https://pypi.org/project/anyio) | 4.9.0 | python3_ia |
+| [anyio](https://pypi.org/project/anyio) | 4.10.0 | python3_ia |
 | [astunparse](https://github.com/simonpercivall/astunparse) | 1.6.3 | python3_ia |
 | [axial_attention](https://github.com/lucidrains/axial-attention) | 0.6.1 | python3_ia |
 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | 0.49.1 | python3_ia |
@@ -16,7 +16,7 @@
 | [google-pasta](https://github.com/google/pasta) | 0.2.0 | python3_ia |
 | [grpcio](https://grpc.io) | 1.71.0 | python3_ia |
 | [h11](https://github.com/python-hyper/h11) | 0.16.0 | python3_ia |
-| [hf-xet](https://github.com/huggingface/xet-core) | 1.4.3 | python3_ia |
+| [hf-xet](https://github.com/huggingface/xet-core) | 1.6.0 | python3_ia |
 | [httpcore2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
 | [httpx2](https://github.com/pydantic/httpx2) | 2.18.2 | python3_ia |
 | [huggingface_hub](https://github.com/huggingface/huggingface_hub) | 2.4.0 | python3_ia |
@@ -25,7 +25,7 @@
 | [jsonargparse](https://pypi.org/project/jsonargparse) | 4.46.0 | python3_ia |
 | [jsonnet](https://jsonnet.org) | 0.21.0 | python3_ia |
 | [keras](https://pypi.org/project/keras) | 3.15.1 | python3_ia |
-| [kernels](https://pypi.org/project/kernels) | 0.19.3 | python3_ia |
+| [kernels](https://github.com/huggingface/kernels) | 0.19.3 | python3_ia |
 | [libclang](https://github.com/sighingnow/libclang) | 18.1.1 | python3_ia |
 | [lightning-utilities](https://github.com/Lightning-AI/utilities) | 0.14.3 | python3_ia |
 | [lightning](https://github.com/Lightning-AI/lightning) | 2.6.6 | python3_ia |
