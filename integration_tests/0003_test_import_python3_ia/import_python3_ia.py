@@ -1,5 +1,6 @@
 import absl #absl_py
 import antlr4 #antlr4-python3-runtime
+import anyio
 import astunparse
 import axial_attention
 import bitsandbytes
@@ -10,6 +11,9 @@ import einops
 import flatbuffers
 import google_auth_oauthlib
 import google #google_auth
+import h11
+import httpcore
+import httpx
 import huggingface_hub
 import hydra #hydra-core
 import importlib_resources
@@ -53,6 +57,8 @@ import rsa
 import safetensors
 import segmentation_models_pytorch
 import sentencepiece
+import shellingham
+import sniffio
 import sympy
 import tabulate
 import tensorboard_data_server
@@ -69,4 +75,5 @@ import torchmetrics
 import torchvision
 import transformers
 import triton
+import typer
 import typeshed_client
