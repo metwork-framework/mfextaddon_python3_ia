@@ -15,8 +15,6 @@ import google #google_auth
 import pasta #google_pasta
 import grpc #grpcio
 import hf_xet
-import httpcore2
-import httpx2
 import huggingface_hub
 import hydra #hydra-core
 import jsonargparse
@@ -68,5 +66,4 @@ import torchmetrics
 import torchvision
 import transformers
 import triton
-import truststore
 import typeshed_client
