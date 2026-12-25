@@ -15,11 +15,14 @@ import google #google_auth
 import pasta #google_pasta
 import grpc #grpcio
 import hf_xet
+import httpcore2
+import httpx2
 import huggingface_hub
 import hydra #hydra-core
 import jsonargparse
 import _jsonnet #jsonnet
 import keras
+import kernels
 import clang #libclang
 import lightning_fabric
 import lightning_utilities
@@ -65,4 +68,5 @@ import torchmetrics
 import torchvision
 import transformers
 import triton
+import truststore
 import typeshed_client
