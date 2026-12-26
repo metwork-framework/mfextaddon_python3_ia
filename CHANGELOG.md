@@ -1,5 +1,12 @@
 # release_2.3 CHANGELOG
 
+## [Unreleased]
+
+### New Features
+
+- bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808)
+- bump anyio from 4.9.0 to 4.10.0 and hf-xet from 1.4.3 to 1.6.0
+
 ## v2.3.8 (2026-09-16)
 
 ### New Features
