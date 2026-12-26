@@ -91,5 +91,6 @@
 - upgrade huggingface_hub to 1.33.0 and hf-xet to 1.8.2
 - bump bitsandbytes to 0.51.0 and timm to 1.0.32 (#359)
 - bump bitsandbytes to 0.51.0 and timm to 1.0.32 (#359)
+- bump transformers from 5.16.1 to 5.25.1 (fix high CVE-2026-145808)
 
 
